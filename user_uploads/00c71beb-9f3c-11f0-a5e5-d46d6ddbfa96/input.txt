@@ -1,0 +1,8 @@
+file 'DSC_0408.JPG'
+duration 1
+file 'DSC_0407.JPG'
+duration 1
+file 'DSC_0410.JPG'
+duration 1
+file 'DSC_0450.JPG'
+duration 1
